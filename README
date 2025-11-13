@@ -1,0 +1,23 @@
+🚀 COMO EXECUTAR O PROJETO 🚀
+
+1. Instalação das dependências:
+
+```bash
+pip install -r requirements.txt
+
+2. Executar o programa principal:
+
+```bash
+python paises_api.py
+
+3. Consultar o banco de dados:
+
+```bash
+python consultar_paises.py
+
+4. Gerar o relatório em PDF:
+
+```bash
+python relatorio_pesquisas.py
+
+# Abra o arquivo PDF gerado para visualizar o relatório detalhado.
